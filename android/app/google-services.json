@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897256918175",
+    "project_id": "loopchat-9bcbf",
+    "storage_bucket": "loopchat-9bcbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897256918175:android:23450f63cb3ed1d8de66aa",
+        "android_client_info": {
+          "package_name": "com.ahmad.loopchat.loopchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKYOE2cvqZs1OfsZByX0uSJ13xiwirZdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

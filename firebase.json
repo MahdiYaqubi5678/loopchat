@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "loopchat-9bcbf",
+          "appId": "1:897256918175:android:23450f63cb3ed1d8de66aa",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "loopchat-9bcbf",
+          "configurations": {
+            "android": "1:897256918175:android:23450f63cb3ed1d8de66aa",
+            "ios": "1:897256918175:ios:9fcb15fecde7c1eede66aa",
+            "macos": "1:897256918175:ios:9fcb15fecde7c1eede66aa",
+            "web": "1:897256918175:web:38e28ceb767844e8de66aa",
+            "windows": "1:897256918175:web:64f2b00c02bd0c61de66aa"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
